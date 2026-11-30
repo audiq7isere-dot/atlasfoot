@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T17:49:56.403578Z",
+  "updatedAt": "2026-11-30T00:12:53.658863Z",
   "items": [
+    {
+      "id": "0XWjMMB6vZk",
+      "title": "تصريحات المنتخب الوطني لكرة القدم الشاطئية بعد الفوز على مالاوي",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-11-29T22:03:01+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/0XWjMMB6vZk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0XWjMMB6vZk"
+    },
+    {
+      "id": "whpE_DVTP10",
+      "title": "المنتخب الوطني لأقل من 17 سنة  يختتم استعداداته لمواجهة الشيلي",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-11-29T21:15:07+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/whpE_DVTP10/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=whpE_DVTP10"
+    },
     {
       "id": "Zn_dJDUv7kE",
       "title": "المنتخب الوطني لكرة القدم الشاطئية يواصل استعداداته لكأس افريقيا للأمم",
@@ -104,22 +120,6 @@
       "publishedAt": "2026-11-16T22:40:08+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/yDs3NnYJg9E/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yDs3NnYJg9E"
-    },
-    {
-      "id": "1WdRzoSjq60",
-      "title": "المنتخب الوطني لأقل من 17 سنة يستعد لخوض غمار المونديال",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-16T22:34:49+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/1WdRzoSjq60/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1WdRzoSjq60"
-    },
-    {
-      "id": "Y2LRuwUtd5Y",
-      "title": "المنتخب الوطني لاقل من 23سنة ينهي استعداداته للقاء",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-16T21:19:41+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/Y2LRuwUtd5Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Y2LRuwUtd5Y"
     }
   ]
 }
