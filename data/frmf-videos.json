@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T16:03:10.109518Z",
+  "updatedAt": "2026-12-02T15:07:00.293708Z",
   "items": [
+    {
+      "id": "clta7VQo_TE",
+      "title": "تصريحات لاعبات المنتخب الوطني النسوي بعد الفوز على فينزويلا",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-12-02T02:07:44+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/clta7VQo_TE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=clta7VQo_TE"
+    },
+    {
+      "id": "RjF_NXo2uUs",
+      "title": "تصريحات المنتخب الوطني لكرة القدم الشاطئية بعد الفوز أمام انغولا",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-12-01T17:42:59+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/RjF_NXo2uUs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RjF_NXo2uUs"
+    },
     {
       "id": "UwPEN4n2cPU",
       "title": "تصريحات المدرب القنطاري  و بعض لاعبي المنتخب الوطني لأقل من 17 سنة عقب التأهل الى دور الثمن النهائي",
@@ -104,22 +120,6 @@
       "publishedAt": "2026-11-20T20:14:18+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/yGQHacJMV4k/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yGQHacJMV4k"
-    },
-    {
-      "id": "9_bix59UDcY",
-      "title": "ٱخر حصة تدريبية للمنتخب الوطني لأقل من 17 سنة قبل مواجهة منتخب جزر فيجي",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-19T20:03:57+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/9_bix59UDcY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=9_bix59UDcY"
-    },
-    {
-      "id": "1Pz-soRTlXo",
-      "title": "الندوة الصحافية للسيد محمد وهبي بعد لقاء النيجر",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-18T09:30:37+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/1Pz-soRTlXo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1Pz-soRTlXo"
     }
   ]
 }
