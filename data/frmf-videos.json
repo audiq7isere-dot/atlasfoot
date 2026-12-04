@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T09:39:56.789689Z",
+  "updatedAt": "2026-12-04T20:49:15.314013Z",
   "items": [
+    {
+      "id": "Cicek_KTB5g",
+      "title": "تصريحات المنتخب الوطني لكرة القدم الشاطئية عقب التأهل لكأس العالم و نهائي كأس أفريقيا",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-12-04T19:53:23+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/Cicek_KTB5g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Cicek_KTB5g"
+    },
     {
       "id": "80TuJ6QFcIA",
       "title": "تصريح مدرب المنتخب الوطني لأقل من 17 أحمد قنطاري عقب المباراة أمام منتخب البرازيل",
@@ -112,14 +120,6 @@
       "publishedAt": "2026-11-23T22:25:48+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/8gG6scigCm0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8gG6scigCm0"
-    },
-    {
-      "id": "G9wxANx4Gqo",
-      "title": "كأس العالم FIFA لأقل من 17 سنة : المنتخب الوطني ينهي استعداداته للمباراة التي ستجمعه بالصين",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-22T20:38:24+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/G9wxANx4Gqo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=G9wxANx4Gqo"
     }
   ]
 }
