@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-06T20:29:40.497424Z",
+  "updatedAt": "2026-12-07T02:32:09.014706Z",
   "items": [
+    {
+      "id": "EuQL2sQUJR4",
+      "title": "تصريحات المنتخب الوطني لكرة القدم الشاطئية بعد نهائي كأس افريقيا",
+      "channel": "Fédération Royale Marocaine de Football",
+      "publishedAt": "2026-12-06T21:49:22+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/EuQL2sQUJR4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EuQL2sQUJR4"
+    },
     {
       "id": "1BlmlBzjIFg",
       "title": "تصريحات لاعبات المنتخب الوطني النسوي قبل مواجهة فرنسا",
@@ -112,14 +120,6 @@
       "publishedAt": "2026-11-26T20:47:07+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/t5wfRRHQUeQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=t5wfRRHQUeQ"
-    },
-    {
-      "id": "-efECsaXGNE",
-      "title": "كأس العالم لأقل من 17 سنة : أشبال الأطلس ينهون استعداداتهم لمواجهة اسبانيا",
-      "channel": "Fédération Royale Marocaine de Football",
-      "publishedAt": "2026-11-25T20:24:27+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/-efECsaXGNE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-efECsaXGNE"
     }
   ]
 }
